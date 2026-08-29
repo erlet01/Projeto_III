@@ -1,0 +1,150 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #121212;
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Container simulando um celular moderno e comprido */
+.mobile-container {
+    position: relative;
+    width: 100%;
+    max-width: 414px;
+    height: 100vh;
+    max-height: 920px; /* Altura alongada típica de smartphones atuais */
+    background: linear-gradient(135deg, #0d1b1e 0%, #050b0d 100%);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+}
+
+@media (min-width: 480px) {
+    .mobile-container {
+        border-radius: 45px;
+        border: 10px solid #222;
+        height: 92vh; /* Mais alto e comprido */
+    }
+}
+
+/* Conteúdo Principal */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.main-content h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.main-content p {
+    color: #8fa3b0;
+    font-size: 1rem;
+}
+
+/* Barra de Navegação Inferior */
+.bottom-nav {
+    position: absolute;
+    bottom: 25px;
+    left: 20px;
+    right: 20px;
+    height: 75px;
+    background: #000000;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    z-index: 100;
+}
+
+.nav-menu {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-menu li {
+    display: flex;
+    justify-content: center;
+}
+
+/* Itens da Navegação */
+.nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #888888;
+    height: 52px;
+    width: 52px;
+    border-radius: 30px;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    background: transparent;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.nav-item i {
+    font-size: 18px;
+    min-width: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+.nav-item .text {
+    opacity: 0;
+    max-width: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    transition: opacity 0.3s ease, max-width 0.4s ease;
+    padding-right: 0;
+}
+
+/* Estado Ativo */
+.nav-item.active {
+    background: #222222;
+    width: auto;
+    padding: 0 16px 0 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.nav-item.active i {
+    color: #ffffff;
+}
+
+.nav-item.active .text {
+    opacity: 1;
+    max-width: 120px;
+    padding-left: 4px;
+}
+
+.nav-item:not(.active):hover {
+    color: #cccccc;
+    background: rgba(255, 255, 255, 0.05);
+}
