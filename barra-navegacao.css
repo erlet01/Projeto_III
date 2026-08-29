@@ -9,7 +9,7 @@
 body {
     background: #121212;
     color: #ffffff;
-    height: 100vh;
+    height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -21,7 +21,7 @@ body {
     position: relative;
     width: 100%;
     max-width: 414px;
-    height: 100vh;
+    height: 100dvh;
     max-height: 920px; /* Altura alongada típica de smartphones atuais */
     background: linear-gradient(135deg, #0d1b1e 0%, #050b0d 100%);
     overflow: hidden;
