@@ -63,8 +63,8 @@ body {
 
 /* Barra de Navegação Inferior */
 .bottom-nav {
-    position: absolute;
-    bottom: 25px;
+position: absolute;
+    bottom: 45px; /* Aumentado para subir a barra */
     left: 20px;
     right: 20px;
     height: 75px;
